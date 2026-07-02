@@ -40,7 +40,6 @@ Durante o estudo, diferentes prompts foram utilizados para explorar o conteúdo 
 > Quem foi Alan Turing e por que ele é considerado o pai da computação moderna?
 
 **Resultado**
-**Resultado**
 
 Foi obtido um panorama geral sobre sua vida, carreira e principais contribuições para a ciência da computação.
 
